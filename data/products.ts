@@ -1,0 +1,25 @@
+import type { CustomizationField, Product } from "@/types";
+
+const baseFields: CustomizationField[] = [
+  { id: "theme", label: "Tema da festa", type: "text", placeholder: "Ex.: jardim, personagem, futebol", required: true },
+  { id: "celebrantName", label: "Nome para personalizar", type: "text", placeholder: "Como deve aparecer na peça?" },
+  { id: "age", label: "Idade", type: "number", placeholder: "Ex.: 7" },
+  { id: "colors", label: "Cores desejadas", type: "text", placeholder: "Ex.: lilás e azul claro" },
+  { id: "reference", label: "Referências e observações", type: "textarea", placeholder: "Conte sua ideia. Você também poderá enviar imagens pelo WhatsApp." },
+];
+
+const quantityField: CustomizationField = { id: "quantity", label: "Quantidade", type: "quantity", placeholder: "Ex.: 20", required: true };
+
+export const products: Product[] = [
+  { id: "topper-personalizado", slug: "topper-personalizado", name: "Topper personalizado", categoryId: "toppers", shortDescription: "Uma composição especial para completar o bolo.", description: "Criado de acordo com o tema, nome, idade e cores da comemoração. O formato final, materiais, prazo e valor são combinados pelo WhatsApp.", images: [], price: { type: "quote" }, featured: true, customizationFields: baseFields, tags: ["topper", "bolo", "papelaria"], accent: "pink" },
+  { id: "cenario-personalizado", slug: "cenario-personalizado", name: "Cenário de festa personalizado", categoryId: "cenarios", shortDescription: "Uma ambientação pensada para o tema da sua festa.", description: "Use esta referência para contar como imagina o cenário. Medidas, itens inclusos, montagem, disponibilidade e valores serão alinhados com a Criative May.", images: [], price: { type: "quote" }, featured: true, customizationFields: [...baseFields, { id: "location", label: "Local ou espaço disponível", type: "textarea", placeholder: "Se souber, conte as medidas ou características do local." }], tags: ["cenário", "decoração", "festa"], accent: "turquoise" },
+  { id: "lembrancinha-personalizada", slug: "lembrancinha-personalizada", name: "Lembrancinha personalizada", categoryId: "lembrancinhas", shortDescription: "Um carinho feito para os convidados levarem.", description: "Lembrancinhas desenvolvidas a partir do tema e da paleta da festa. Informe a quantidade aproximada para receber uma orientação mais precisa.", images: [], price: { type: "quote" }, featured: true, customizationFields: [quantityField, ...baseFields], tags: ["lembrancinha", "personalizado"], accent: "blue" },
+  { id: "amigurumi-personalizado", slug: "amigurumi-personalizado", name: "Amigurumi personalizado", categoryId: "amigurumis", shortDescription: "Peça artesanal inspirada no personagem ou tema escolhido.", description: "Conte qual personagem ou ideia deseja. Tamanho, possibilidades de execução, prazo e valor serão confirmados após a avaliação da referência.", images: [], price: { type: "quote" }, featured: false, customizationFields: [{ id: "character", label: "Personagem ou inspiração", type: "text", placeholder: "Qual peça você imagina?", required: true }, quantityField, { id: "size", label: "Tamanho desejado", type: "text", placeholder: "Pode ser aproximado" }, { id: "reference", label: "Observações", type: "textarea", placeholder: "Conte os detalhes importantes." }], tags: ["amigurumi", "artesanal"], accent: "lilac" },
+  { id: "personalizado-para-festa", slug: "personalizado-para-festa", name: "Personalizado para festa", categoryId: "personalizados", shortDescription: "Uma peça criada especialmente para o seu momento.", description: "Ideal para apresentar uma ideia que não se encaixa nas outras categorias. Conte o que procura e a Criative May conversa com você sobre as possibilidades.", images: [], price: { type: "quote" }, featured: false, customizationFields: [{ id: "item", label: "O que você gostaria de criar?", type: "text", placeholder: "Descreva o item", required: true }, quantityField, ...baseFields], tags: ["silhouette", "papelaria", "personalizado"], accent: "pink" },
+  { id: "kit-festa-personalizado", slug: "kit-festa-personalizado", name: "Kit para festa personalizado", categoryId: "kits", shortDescription: "Itens coordenados para dar unidade à comemoração.", description: "Selecione os tipos de peça que procura e conte o estilo da festa. A composição do kit será definida com você pelo WhatsApp.", images: [], price: { type: "quote" }, featured: true, customizationFields: [{ id: "items", label: "Itens de interesse", type: "checkbox", options: ["Topper", "Lembrancinhas", "Decoração", "Cenário", "Amigurumi", "Outros personalizados"], required: true }, ...baseFields], tags: ["kit", "festa", "completo"], accent: "turquoise" },
+];
+
+export const getProductBySlug = (slug: string) => products.find((product) => product.slug === slug);
+export const getCategoryById = (id: string) => categoriesFallback[id];
+const categoriesFallback: Record<string, string> = { toppers: "Toppers", cenarios: "Cenários", lembrancinhas: "Lembrancinhas", amigurumis: "Amigurumis", personalizados: "Personalizados", kits: "Kits para festa" };
+
