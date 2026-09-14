@@ -2,7 +2,7 @@ export type PriceType = "fixed" | "startingAt" | "quote";
 
 export interface Price { type: PriceType; value?: number }
 export type CustomizationValue = string | number | boolean | string[];
-export type CustomizationFieldType = "text" | "number" | "date" | "textarea" | "select" | "color" | "quantity" | "checkbox";
+export type CustomizationFieldType = "text" | "number" | "date" | "textarea" | "select" | "color" | "quantity" | "checkbox" | "tel" | "time";
 
 export interface CustomizationField {
   id: string;
@@ -11,6 +11,8 @@ export interface CustomizationField {
   placeholder?: string;
   required?: boolean;
   options?: string[];
+  after?: string;
+  when?: { field: string; value: string };
 }
 
 export interface Product {
@@ -23,6 +25,7 @@ export interface Product {
   images: string[];
   price: Price;
   featured: boolean;
+  productionDays?: number;
   customizationFields: CustomizationField[];
   tags: string[];
   accent: "pink" | "lilac" | "blue" | "turquoise";

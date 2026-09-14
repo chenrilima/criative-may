@@ -7,7 +7,7 @@ import { useBudget } from "@/hooks/useBudget";
 import { BrandLogo } from "./BrandLogo";
 
 const links = [
-  ["Início", "/"], ["Produtos", "/produtos"], ["Nossos trabalhos", "/#trabalhos"], ["Como funciona", "/#como-funciona"], ["FAQ", "/#faq"],
+  ["Início", "/"], ["Produtos", "/produtos"], ["Quem sou eu", "/#quem-sou-eu"], ["Como funciona", "/#como-funciona"], ["FAQ", "/#faq"],
 ] as const;
 
 export function Header() {

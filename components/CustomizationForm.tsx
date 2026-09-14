@@ -1,29 +1,10 @@
 "use client";
-
-import { useState } from "react";
+import { useId, useState } from "react";
 import type { CustomizationField, CustomizationValue } from "@/types";
-
-export function CustomizationForm({ fields, onSubmit }: { fields: CustomizationField[]; onSubmit: (data: Record<string, CustomizationValue>) => void }) {
-  const [values, setValues] = useState<Record<string, CustomizationValue>>({});
-  const [errors, setErrors] = useState<Record<string, string>>({});
-  const setValue = (id: string, value: CustomizationValue) => { setValues((current) => ({ ...current, [id]: value })); setErrors((current) => ({ ...current, [id]: "" })); };
-  const submit = (event: React.FormEvent) => {
-    event.preventDefault();
-    const nextErrors: Record<string, string> = {};
-    fields.forEach((field) => { const value = values[field.id]; if (field.required && (value === undefined || value === "" || (Array.isArray(value) && value.length === 0))) nextErrors[field.id] = "Preencha este campo para continuar."; });
-    setErrors(nextErrors); if (!Object.keys(nextErrors).length) onSubmit(values);
-  };
-
-  return <form onSubmit={submit} className="grid gap-5" noValidate>
-    {fields.map((field) => <div key={field.id}>
-      <label htmlFor={field.id} className="field-label">{field.label}{field.required && <span className="text-brand-deep"> *</span>}</label>
-      {field.type === "textarea" ? <textarea id={field.id} rows={4} placeholder={field.placeholder} value={String(values[field.id] ?? "")} onChange={(e) => setValue(field.id, e.target.value)} className="field-input resize-y" aria-invalid={Boolean(errors[field.id])} />
-      : field.type === "select" ? <select id={field.id} value={String(values[field.id] ?? "")} onChange={(e) => setValue(field.id, e.target.value)} className="field-input"><option value="">Selecione</option>{field.options?.map((option) => <option key={option}>{option}</option>)}</select>
-      : field.type === "checkbox" ? <div className="grid gap-2 rounded-2xl border border-line bg-cream p-3">{field.options?.map((option) => { const selected = Array.isArray(values[field.id]) ? values[field.id] as string[] : []; return <label key={option} className="flex min-h-11 cursor-pointer items-center gap-3 rounded-xl px-2 hover:bg-white"><input type="checkbox" checked={selected.includes(option)} onChange={(e) => setValue(field.id, e.target.checked ? [...selected, option] : selected.filter((value) => value !== option))} className="size-4 accent-brand-deep" />{option}</label>; })}</div>
-      : <input id={field.id} type={field.type === "quantity" ? "number" : field.type} min={field.type === "number" || field.type === "quantity" ? 1 : undefined} placeholder={field.placeholder} value={String(values[field.id] ?? "")} onChange={(e) => setValue(field.id, e.target.value)} className="field-input" aria-invalid={Boolean(errors[field.id])} />}
-      {errors[field.id] && <p className="mt-1 text-sm text-red-700" role="alert">{errors[field.id]}</p>}
-    </div>)}
-    <button className="button-primary mt-2 w-full" type="submit">Adicionar ao orçamento</button>
-  </form>;
+export function CustomizationForm({ fields, onSubmit, submitLabel = "Adicionar ao orçamento" }: { fields: CustomizationField[]; onSubmit: (data: Record<string, CustomizationValue>) => void; submitLabel?: string }) {
+ const prefix = useId(), [values, setValues] = useState<Record<string, CustomizationValue>>({}), [errors, setErrors] = useState<Record<string, string>>({});
+ const visible = fields.filter((f) => (!f.when || values[f.when.field] === f.when.value) && (!f.after || Boolean(String(values[f.after] ?? "").trim())));
+ const change = (id: string, value: string | string[]) => { setValues((previous) => { const next = { ...previous, [id]: value }; if (id === "audience") { delete next.model; delete next.quantity; delete next.details; delete next.idea; delete next.delivery; } fields.forEach((f) => { if (f.when && !fields.some((candidate) => candidate.id === f.id && (!candidate.when || next[candidate.when.field] === candidate.when.value))) delete next[f.id]; }); return next; }); setErrors({}); };
+ const submit = (event: React.FormEvent<HTMLFormElement>) => { event.preventDefault(); const issues: Record<string, string> = {}; fields.filter((f) => !f.when || values[f.when.field] === f.when.value).forEach((f) => { const value = values[f.id]; if (f.required && (!value || !String(value).trim() || Array.isArray(value) && !value.length)) issues[f.id] = "Preencha este campo para continuar."; if (f.type === "tel" && value && !/^\d{10,13}$/.test(String(value).replace(/\D/g, ""))) issues[f.id] = "Informe um telefone válido com DDD."; if ((f.type === "quantity" || f.type === "number") && value && (!Number.isInteger(Number(value)) || Number(value) < 1)) issues[f.id] = "Informe uma quantidade inteira maior que zero."; }); setErrors(issues); if (Object.keys(issues).length) { document.getElementById(prefix + Object.keys(issues)[0])?.focus(); return; } onSubmit(Object.fromEntries(visible.filter((f) => values[f.id] !== undefined && String(values[f.id]).trim()).map((f) => [f.id, values[f.id]]))); };
+ return <form onSubmit={submit} className="grid gap-4" noValidate>{visible.map((field) => { const id = prefix + field.id; const props = { id, required: field.required, "aria-invalid": Boolean(errors[field.id]), "aria-describedby": errors[field.id] ? id + "-error" : undefined, className: "field-input", value: String(values[field.id] ?? ""), onChange: (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => change(field.id, e.target.value) }; return <div key={field.id}><label htmlFor={id} className="field-label">{field.label}{field.required && " *"}</label>{field.type === "textarea" ? <textarea {...props} rows={3} placeholder={field.placeholder}/> : field.type === "select" ? <select {...props}><option value="">Selecione</option>{field.options?.map((option) => <option key={option}>{option}</option>)}</select> : field.type === "checkbox" ? <fieldset className="rounded-xl border border-line p-3"><legend className="sr-only">{field.label}</legend>{field.options?.map((option) => { const selected = (values[field.id] as string[]) || []; return <label key={option} className="flex min-h-11 items-center gap-3"><input type="checkbox" checked={selected.includes(option)} onChange={(e) => change(field.id, e.target.checked ? [...selected, option] : selected.filter((v) => v !== option))}/>{option}</label>; })}</fieldset> : <input {...props} type={field.type === "quantity" ? "number" : field.type} inputMode={field.type === "tel" ? "tel" : field.type === "quantity" ? "numeric" : undefined} min={field.type === "quantity" || field.type === "number" ? 1 : undefined} step={field.type === "quantity" ? 1 : undefined} autoComplete={field.type === "tel" ? "tel" : field.id === "name" ? "name" : undefined} placeholder={field.placeholder}/>} {errors[field.id] && <p id={id + "-error"} role="alert" className="mt-1 text-sm text-red-700">{errors[field.id]}</p>}</div>; })}<button type="submit" className="button-primary w-full">{submitLabel}</button></form>;
 }
-

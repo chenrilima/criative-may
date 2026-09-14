@@ -1,0 +1,1 @@
+export const ownerPresentation = { title: "Prazer, vamos criar juntas?", introduction: "[Texto provisório] Uma breve apresentação da responsável pela Criative May será compartilhada aqui.", work: "[Texto provisório] Este espaço contará sua relação com o artesanato e o cuidado na criação de cada peça.", images: [] as string[] };

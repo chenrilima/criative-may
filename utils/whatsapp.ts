@@ -1,5 +1,5 @@
 import { siteConfig } from "@/data/site";
-import type { Budget, CustomizationValue, Price } from "@/types";
+import type { Budget, CustomizationValue, Price, Product } from "@/types";
 
 const deliveryLabels = { pickup: "Retirada", delivery: "Entrega", combined: "Combinar" } as const;
 
@@ -22,24 +22,13 @@ function formatValue(value: CustomizationValue) {
 }
 
 export function generateWhatsAppMessage(budget: Budget): string {
-  const lines = ["Olá! Montei um orçamento pelo site da Criative May ✨", "", "*DADOS DA FESTA*", `Nome: ${budget.clientData.name}`];
+  const lines = ["Olá! Montei um orçamento pelo site da Criative May ✨", "", "*SEUS DADOS*"];
+  if (budget.clientData.name.trim()) lines.push(`Nome: ${budget.clientData.name}`);
   if (budget.clientData.phone) lines.push(`Telefone: ${budget.clientData.phone}`);
   if (budget.clientData.festDate) lines.push(`Data da festa: ${formatDate(budget.clientData.festDate)}`);
   if (budget.clientData.city) lines.push(`Cidade: ${budget.clientData.city}`);
   if (budget.clientData.neighborhood) lines.push(`Bairro: ${budget.clientData.neighborhood}`);
   if (budget.clientData.delivery) lines.push(`Forma de recebimento: ${deliveryLabels[budget.clientData.delivery]}`);
-
-  const brief = budget.partyBrief;
-  if (brief.theme || brief.celebrantName || brief.interests.length || brief.colors) {
-    lines.push("", "*IDEIA DA FESTA*");
-    if (brief.theme) lines.push(`Tema: ${brief.theme}`);
-    if (brief.celebrantName) lines.push(`Nome para personalizar: ${brief.celebrantName}`);
-    if (brief.age) lines.push(`Idade: ${brief.age}`);
-    if (brief.interests.length) lines.push(`Procuro: ${brief.interests.join(", ")}`);
-    if (brief.approximateQuantity) lines.push(`Quantidade aproximada: ${brief.approximateQuantity}`);
-    if (brief.colors) lines.push(`Cores: ${brief.colors}`);
-    if (brief.observations) lines.push(`Detalhes: ${brief.observations}`);
-  }
 
   lines.push("", "*ITENS DO ORÇAMENTO*");
   budget.items.forEach((item) => {
@@ -57,3 +46,12 @@ export function generateWhatsAppMessage(budget: Budget): string {
 export const getWhatsAppURL = (message: string) => `https://wa.me/${siteConfig.whatsappInternational}?text=${encodeURIComponent(message)}`;
 export const getDirectWhatsAppMessage = () => "Olá! Vim pelo site da Criative May e gostaria de mais informações.";
 
+
+export function generateProductWhatsAppMessage(product: Product, values: Record<string, CustomizationValue>): string {
+ const lines = ["Olá! Vim pelo site da Criative May e gostaria de solicitar um orçamento.", "", `Produto: ${product.name}`];
+ product.customizationFields.filter((f) => !f.when || values[f.when.field] === f.when.value).forEach((field) => {
+  const value = values[field.id]; if (value === undefined || !String(value).trim() || Array.isArray(value) && !value.length) return;
+  lines.push(`${field.label}: ${field.type === "date" ? formatDate(String(value)) : formatValue(value)}`);
+ });
+ return lines.join("\n");
+}

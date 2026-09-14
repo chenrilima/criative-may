@@ -2,7 +2,7 @@ import type { FAQ } from "@/types";
 
 const confirm = "Como essa informação pode variar conforme o produto e a agenda, confirme os detalhes diretamente com a Criative May pelo WhatsApp.";
 export const faqs: FAQ[] = [
-  { id: "antecedencia", question: "Com quanto tempo de antecedência devo fazer meu pedido?", answer: `O prazo depende do tipo de criação, quantidade e data da festa. ${confirm}` },
+  { id: "antecedencia", question: "Com quanto tempo de antecedência devo fazer meu pedido?", answer: `O tempo de produção é de 10 dias para Topper, 15 dias para Lembrancinhas e 20 dias para Amigurumis. Cenários, Personalizados e Kit para Festa têm prazo sob consulta. A disponibilidade e a data final são confirmadas no atendimento. ${confirm}` },
   { id: "temas", question: "Vocês trabalham com qualquer tema?", answer: "Envie o tema ou uma referência para a Criative May avaliar as possibilidades de personalização com você." },
   { id: "cores", question: "É possível escolher as cores?", answer: "Você pode informar sua paleta preferida no formulário. A disponibilidade de tons e materiais será confirmada durante o atendimento." },
   { id: "minimo", question: "Existe quantidade mínima?", answer: `A quantidade mínima, quando houver, varia de acordo com o item. ${confirm}` },
