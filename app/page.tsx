@@ -1,3 +1,4 @@
+import { PortfolioGrid } from "@/components/PortfolioGrid";
 import Link from "next/link";
 import { ArrowRight, Heart, Instagram, MessageCircle, Palette, Search, Send, Sparkles } from "lucide-react";
 import { Header } from "@/components/Header";
@@ -30,6 +31,7 @@ export default function HomePage() {
 
     <section id="monte-sua-festa" className="section-space bg-[#f2eaf1]"><div className="container-shell"><p className="eyebrow">Encontre sua criação</p><h2 className="section-title mt-3">O que você está procurando?</h2><p className="section-copy mb-8">Escolha uma categoria para conhecer as fotos e solicitar seu orçamento.</p><PartyBuilder /></div></section>
     <section id="produtos" className="section-space bg-white"><div className="container-shell"><p className="eyebrow">Feitos para celebrar</p><h2 className="section-title mt-3">Conheça os produtos</h2><p className="section-copy">Fotografias reais, detalhes e possibilidades para sua comemoração.</p><div className="mt-9 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{products.map((product) => <ProductCard key={product.id} product={product} />)}</div></div></section>
+    <section id="portfolio" className="section-space"><div className="container-shell"><p className="eyebrow">Trabalhos realizados</p><h2 className="section-title mt-3">Nosso Portfólio</h2><p className="section-copy mb-8">Detalhes e momentos que já criamos com carinho.</p><PortfolioGrid /></div></section>
     <section id="quem-sou-eu" className="section-space"><div className="container-shell grid items-center gap-9 lg:grid-cols-2"><div className="mx-auto aspect-square w-full max-w-md overflow-hidden rounded-[3rem]"><VisualPlaceholder label="Espaço para foto da responsável" accent="lilac" className="h-full" /></div><div><p className="eyebrow">Quem sou eu</p><h2 className="section-title mt-3">{ownerPresentation.title}</h2><p className="section-copy">{ownerPresentation.introduction}</p><p className="mt-4 leading-7 text-muted">{ownerPresentation.work}</p><p className="mt-4 text-xs text-muted">Apresentação provisória — conteúdo e fotografia a substituir.</p></div></div></section>
 
     <section id="como-funciona" className="section-space bg-white"><div className="container-shell"><div className="text-center"><p className="eyebrow">Simples e próximo</p><h2 className="section-title mt-3">Como funciona</h2></div><div className="mt-10 grid gap-4 md:grid-cols-4">{[

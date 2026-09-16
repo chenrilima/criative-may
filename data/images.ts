@@ -26,7 +26,6 @@ export const productImages = {
     "/images/personalizados/1.webp",
     "/images/personalizados/2.webp",
     "/images/personalizados/3.webp",
-    "/images/personalizados/4.webp",
     "/images/personalizados/5.webp",
     "/images/personalizados/6.webp",
     "/images/personalizados/7.webp",
