@@ -1,0 +1,439 @@
+{
+  "/images/toppers/0.webp": {
+    "category": "Toppers",
+    "alt": "Bolo com topper da Branca de Neve e nome Alice"
+  },
+  "/images/toppers/1.webp": {
+    "category": "Toppers",
+    "alt": "Topper de aniversário com personagem e nome Antônio"
+  },
+  "/images/toppers/2.webp": {
+    "category": "Toppers",
+    "alt": "Topper azul com castelo e nome Alice"
+  },
+  "/images/toppers/3.webp": {
+    "category": "Toppers",
+    "alt": "Topper de castelo rosa em bolo de aniversário"
+  },
+  "/images/toppers/4.webp": {
+    "category": "Toppers",
+    "alt": "Topper da Alice no País das Maravilhas",
+    "order": 2
+  },
+  "/images/toppers/5.webp": {
+    "category": "Toppers",
+    "alt": "Topper da Pequena Sereia em bolo azul"
+  },
+  "/images/toppers/6.webp": {
+    "category": "Toppers",
+    "alt": "Topper dos super-heróis com nome Miguel"
+  },
+  "/images/cenarios/12.webp": {
+    "category": "Cenários",
+    "alt": "Cenário rosa com borboletas e balões"
+  },
+  "/images/cenarios/11.webp": {
+    "category": "Cenários",
+    "alt": "Decoração de aniversário de 60 anos em rosa e dourado"
+  },
+  "/images/cenarios/0.webp": {
+    "category": "Cenários",
+    "alt": "Mesa de festa com tema de futebol"
+  },
+  "/images/cenarios/1.webp": {
+    "category": "Cenários",
+    "alt": "Cenário floral em rosa e verde"
+  },
+  "/images/cenarios/2.webp": {
+    "category": "Cenários",
+    "alt": "Decoração de aniversário com balões laranja e azul"
+  },
+  "/images/cenarios/3.webp": {
+    "category": "Cenários",
+    "alt": "Mesa de aniversário de 18 anos em rosa"
+  },
+  "/images/cenarios/4.webp": {
+    "category": "Cenários",
+    "alt": "Mesas com decoração em azul e rosa"
+  },
+  "/images/cenarios/5.webp": {
+    "category": "Cenários",
+    "alt": "Cenário com balões pretos e dourados"
+  },
+  "/images/cenarios/6.webp": {
+    "category": "Cenários",
+    "alt": "Decoração com painel de futebol"
+  },
+  "/images/cenarios/7.webp": {
+    "category": "Cenários",
+    "alt": "Cenário de chá de bebê com balões em tons suaves"
+  },
+  "/images/cenarios/8.webp": {
+    "category": "Cenários",
+    "alt": "Decoração infantil em laranja e verde"
+  },
+  "/images/cenarios/9.webp": {
+    "category": "Cenários",
+    "alt": "Chá de bebê com ursinhos e balões"
+  },
+  "/images/cenarios/10.webp": {
+    "category": "Cenários",
+    "alt": "Cenário de aniversário com balões rosa e dourados"
+  },
+  "/images/lembrancinhas/0.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Lembrancinha azul da Patrulha Canina"
+  },
+  "/images/lembrancinhas/1.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Tubos personalizados com dinossauros"
+  },
+  "/images/lembrancinhas/2.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Lembrancinhas em formato de pirâmide"
+  },
+  "/images/lembrancinhas/3.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Balde rosa personalizado para aniversário"
+  },
+  "/images/lembrancinhas/4.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Lembrancinha de astronauta com balão azul"
+  },
+  "/images/lembrancinhas/5.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Composição de lembrancinhas em verde e laranja"
+  },
+  "/images/lembrancinhas/6.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Lembrancinhas azuis dispostas na mesa"
+  },
+  "/images/lembrancinhas/7.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Caixas transparentes personalizadas com dinossauros"
+  },
+  "/images/lembrancinhas/8.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Lembrancinha com estampa de super-heróis"
+  },
+  "/images/lembrancinhas/9.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Caixas laranja com dinossauros"
+  },
+  "/images/lembrancinhas/10.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Lembrancinhas do Homem-Aranha"
+  },
+  "/images/lembrancinhas/11.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Balde de praia personalizado"
+  },
+  "/images/lembrancinhas/12.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Copo verde personalizado"
+  },
+  "/images/lembrancinhas/13.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Caixa azul da Patrulha Canina"
+  },
+  "/images/lembrancinhas/14.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Caixas com personagens Baby Shark"
+  },
+  "/images/lembrancinhas/15.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Lembrancinhas com personagens infantis"
+  },
+  "/images/lembrancinhas/16.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Conjunto de lembrancinhas Baby Shark"
+  },
+  "/images/lembrancinhas/17.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Copo verde com nome Vinícius"
+  },
+  "/images/lembrancinhas/18.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Conjunto de copos verdes personalizados"
+  },
+  "/images/lembrancinhas/19.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Sacola azul da Patrulha Canina"
+  },
+  "/images/lembrancinhas/20.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Lembrancinhas de astronauta embaladas"
+  },
+  "/images/lembrancinhas/21.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Conjunto de baldes personalizados"
+  },
+  "/images/lembrancinhas/22.webp": {
+    "category": "Lembrancinhas",
+    "alt": "Mochila personalizada de super-heróis"
+  },
+  "/images/personalizados/0.webp": {
+    "category": "Personalizados",
+    "alt": "Caixas laranja decoradas com dinossauros"
+  },
+  "/images/personalizados/1.webp": {
+    "category": "Personalizados",
+    "alt": "Caixas pirâmide com fitas verdes"
+  },
+  "/images/personalizados/2.webp": {
+    "category": "Personalizados",
+    "alt": "Caixas transparentes com tema de dinossauros"
+  },
+  "/images/personalizados/3.webp": {
+    "category": "Personalizados",
+    "alt": "Bolo decorado com dinossauros em tons de verde e laranja"
+  },
+  "/images/personalizados/5.webp": {
+    "category": "Personalizados",
+    "alt": "Caixinhas Baby Shark com apliques de tubarão",
+    "order": 7
+  },
+  "/images/personalizados/6.webp": {
+    "category": "Personalizados",
+    "alt": "Caixa transparente com astronauta de papel"
+  },
+  "/images/personalizados/7.webp": {
+    "category": "Personalizados",
+    "alt": "Mesa com personalizados azuis e dourados e letras decorativas"
+  },
+  "/images/personalizados/8.webp": {
+    "category": "Personalizados",
+    "alt": "Detalhe de uma caixa de astronauta em fundo cinza"
+  },
+  "/images/personalizados/9.webp": {
+    "category": "Personalizados",
+    "alt": "Caixinhas verdes e brancas com dinossauros"
+  },
+  "/images/amigurumis/0.webp": {
+    "category": "Amigurumis",
+    "alt": "Guirlanda natalina de crochê"
+  },
+  "/images/amigurumis/1.webp": {
+    "category": "Amigurumis",
+    "alt": "Chaveiros de personagens em amigurumi",
+    "order": 5
+  },
+  "/images/amigurumis/2.webp": {
+    "category": "Amigurumis",
+    "alt": "Boneco de crochê com roupa azul e vermelha"
+  },
+  "/images/amigurumis/3.webp": {
+    "category": "Amigurumis",
+    "alt": "Móbile de berço com animais de crochê"
+  },
+  "/images/amigurumis/4.webp": {
+    "category": "Amigurumis",
+    "alt": "Quadro decorativo com ursinhos em amigurumi"
+  },
+  "/images/personalizados/4.webp": {
+    "category": "Personalizados",
+    "alt": "Mochila personalizada do Miguel em azul e laranja"
+  },
+  "/images/eventos/casa-magica-01.jpeg": {
+    "category": "Cenários",
+    "alt": "Mesa com painel turquesa, balões e bolo de dois andares",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.12.jpeg"
+  },
+  "/images/eventos/casa-magica-02.jpeg": {
+    "category": "Cenários",
+    "alt": "Display de gato amarelo sobre a mesa decorada",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.12 (1).jpeg"
+  },
+  "/images/eventos/casa-magica-03.jpeg": {
+    "category": "Cenários",
+    "alt": "Display de gata sereia com detalhes em azul e rosa",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.12 (2).jpeg"
+  },
+  "/images/eventos/casa-magica-04.jpeg": {
+    "category": "Lembrancinhas",
+    "alt": "Sacolas coloridas personalizadas com laço azul",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.13.jpeg"
+  },
+  "/images/eventos/casa-magica-05.jpeg": {
+    "category": "Lembrancinhas",
+    "alt": "Fileira de sacolas com estampa da casa temática",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.13 (1).jpeg"
+  },
+  "/images/eventos/casa-magica-06.jpeg": {
+    "category": "Toppers",
+    "alt": "Vela de cinco anos e apliques no bolo rosa e lilás",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.13 (2).jpeg"
+  },
+  "/images/eventos/casa-magica-07.jpeg": {
+    "category": "Cenários",
+    "alt": "Arco de balões rosa, lilás e verde ao lado do painel",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.14.jpeg"
+  },
+  "/images/eventos/casa-magica-08.jpeg": {
+    "category": "Cenários",
+    "alt": "Painel redondo com a Gabby e os personagens da festa",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.16.jpeg"
+  },
+  "/images/eventos/casa-magica-09.jpeg": {
+    "category": "Cenários",
+    "alt": "Vista lateral das mesas com lembrancinhas e número iluminado",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.16 (1).jpeg"
+  },
+  "/images/eventos/casa-magica-10.jpeg": {
+    "category": "Cenários",
+    "alt": "Mesa do bolo com displays e lembrancinhas em bandejas",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.16 (2).jpeg",
+    "order": 4
+  },
+  "/images/eventos/casa-magica-11.jpeg": {
+    "category": "Cenários",
+    "alt": "Vista frontal da festa com sacolas nas laterais da mesa",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.16 (3).jpeg"
+  },
+  "/images/eventos/casa-magica-12.jpeg": {
+    "category": "Cenários",
+    "alt": "Composição das duas mesas com o número cinco iluminado",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.16 (4).jpeg"
+  },
+  "/images/eventos/casa-magica-13.jpeg": {
+    "category": "Cenários",
+    "alt": "Bolo e caixas com laços ao lado do painel de personagens",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.17.jpeg"
+  },
+  "/images/eventos/casa-magica-14.jpeg": {
+    "category": "Toppers",
+    "alt": "Apliques de personagens e vela lilás no bolo",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.17 (1).jpeg"
+  },
+  "/images/eventos/casa-magica-15.jpeg": {
+    "category": "Cenários",
+    "alt": "Display de gato amarelo à frente do bolo e das caixas",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.17 (2).jpeg"
+  },
+  "/images/eventos/casa-magica-16.jpeg": {
+    "category": "Lembrancinhas",
+    "alt": "Tubetes de doces com apliques dos personagens",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.17 (3).jpeg"
+  },
+  "/images/eventos/casa-magica-17.jpeg": {
+    "category": "Lembrancinhas",
+    "alt": "Caixas rosa com número cinco e apliques de gatinhos",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.21.jpeg"
+  },
+  "/images/eventos/casa-magica-18.jpeg": {
+    "category": "Cenários",
+    "alt": "Display de gata sereia à frente do arco de balões",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.22.jpeg"
+  },
+  "/images/eventos/casa-magica-19.jpeg": {
+    "category": "Lembrancinhas",
+    "alt": "Caixas em formato de casa com telhado rosa",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.23.jpeg"
+  },
+  "/images/eventos/casa-magica-20.jpeg": {
+    "category": "Cenários",
+    "alt": "Display da Gabby abraçando um gato branco",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.23 (1).jpeg"
+  },
+  "/images/eventos/casa-magica-21.jpeg": {
+    "category": "Cenários",
+    "alt": "Número cinco iluminado ao lado das caixinhas com alça",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.23 (2).jpeg"
+  },
+  "/images/eventos/casa-magica-22.jpeg": {
+    "category": "Cenários",
+    "alt": "Número cinco em primeiro plano e mesa temática ao fundo",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.23 (3).jpeg"
+  },
+  "/images/eventos/casa-magica-23.jpeg": {
+    "category": "Cenários",
+    "alt": "Detalhe das luzes no número cinco da mesa",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.23 (4).jpeg"
+  },
+  "/images/eventos/casa-magica-24.jpeg": {
+    "category": "Lembrancinhas",
+    "alt": "Caixinhas com alças, apliques e faixas em tons pastel",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.24.jpeg",
+    "order": 3
+  },
+  "/images/eventos/casa-magica-25.jpeg": {
+    "category": "Cenários",
+    "alt": "Display de carro roxo com a Gabby e um gato branco",
+    "work": "A Casa Mágica da Gabby",
+    "original": "WhatsApp Image 2026-12-14 at 09.53.25.jpeg"
+  },
+  "/images/eventos/floral-26.jpeg": {
+    "category": "Cenários",
+    "alt": "Mesa floral com arranjos, doces e letra M iluminada",
+    "work": "Aniversário floral",
+    "original": "WhatsApp Image 2026-12-14 at 09.58.35.jpeg"
+  },
+  "/images/eventos/floral-27.jpeg": {
+    "category": "Cenários",
+    "alt": "Detalhe das mesas de madeira e arranjos de flores rosa",
+    "work": "Aniversário floral",
+    "original": "WhatsApp Image 2026-12-14 at 09.58.35 (1).jpeg"
+  },
+  "/images/eventos/floral-28.jpeg": {
+    "category": "Cenários",
+    "alt": "Painel floral com arco de balões rosa, creme e metalizados",
+    "work": "Aniversário floral",
+    "original": "WhatsApp Image 2026-12-14 at 09.58.35 (2).jpeg",
+    "order": 1
+  },
+  "/images/eventos/boteco-29.jpeg": {
+    "category": "Cenários",
+    "alt": "Decoração com painel de tijolos e balões dourados",
+    "work": "Aniversário com tema boteco",
+    "original": "WhatsApp Image 2026-12-14 at 09.58.36.jpeg"
+  },
+  "/images/eventos/boteco-30.jpeg": {
+    "category": "Cenários",
+    "alt": "Mesas de caixotes, letra M iluminada e balões pretos e dourados",
+    "work": "Aniversário com tema boteco",
+    "original": "WhatsApp Image 2026-12-14 at 09.58.36 (1).jpeg",
+    "order": 6
+  },
+  "/images/eventos/boteco-31.jpeg": {
+    "category": "Cenários",
+    "alt": "Vista lateral da mesa com bolo, doces e balões dourados",
+    "work": "Aniversário com tema boteco",
+    "original": "WhatsApp Image 2026-12-14 at 09.58.36 (2).jpeg"
+  },
+  "/images/eventos/floral-32.jpeg": {
+    "category": "Cenários",
+    "alt": "Vista frontal do painel floral e das mesas da comemoração",
+    "work": "Aniversário floral",
+    "original": "WhatsApp Image 2026-12-14 at 09.58.36 (3).jpeg"
+  },
+  "/images/eventos/floral-33.jpeg": {
+    "category": "Lembrancinhas",
+    "alt": "Lembrancinhas cilíndricas com estampa floral",
+    "work": "Aniversário floral",
+    "original": "WhatsApp Image 2026-12-14 at 09.58.36 (4).jpeg"
+  }
+}

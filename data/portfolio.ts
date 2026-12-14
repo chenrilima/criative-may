@@ -1,15 +1,36 @@
-import { productImages } from "./images";
+import generatedPhotos from "./portfolio.generated.json";
 
-// Reuse the catalog assets; the hero and institutional images are intentionally excluded.
-export const portfolioGroups = [
-  { label: "Toppers", images: productImages.toppers, descriptions: ["Bolo com topper da Branca de Neve e nome Alice", "Topper de aniversário com personagem e nome Antônio", "Topper azul com castelo e nome Alice", "Topper de castelo rosa em bolo de aniversário", "Topper da Alice no País das Maravilhas", "Topper da Pequena Sereia em bolo azul", "Topper dos super-heróis com nome Miguel"] },
-  { label: "Cenários", images: productImages.cenarios, descriptions: ["Cenário rosa com borboletas e balões", "Decoração de aniversário de 60 anos em rosa e dourado", "Mesa de festa com tema de futebol", "Cenário floral em rosa e verde", "Decoração de aniversário com balões laranja e azul", "Mesa de aniversário de 18 anos em rosa", "Mesas com decoração em azul e rosa", "Cenário com balões pretos e dourados", "Decoração com painel de futebol", "Cenário de chá de bebê com balões em tons suaves", "Decoração infantil em laranja e verde", "Chá de bebê com ursinhos e balões", "Cenário de aniversário com balões rosa e dourados"] },
-  { label: "Lembrancinhas", images: productImages.lembrancinhas, descriptions: ["Lembrancinha azul da Patrulha Canina", "Tubos personalizados com dinossauros", "Lembrancinhas em formato de pirâmide", "Balde rosa personalizado para aniversário", "Lembrancinha de astronauta com balão azul", "Composição de lembrancinhas em verde e laranja", "Lembrancinhas azuis dispostas na mesa", "Caixas transparentes personalizadas com dinossauros", "Lembrancinha com estampa de super-heróis", "Caixas laranja com dinossauros", "Lembrancinhas do Homem-Aranha", "Balde de praia personalizado", "Copo verde personalizado", "Caixa azul da Patrulha Canina", "Caixas com personagens Baby Shark", "Lembrancinhas com personagens infantis", "Conjunto de lembrancinhas Baby Shark", "Copo verde com nome Vinícius", "Conjunto de copos verdes personalizados", "Sacola azul da Patrulha Canina", "Lembrancinhas de astronauta embaladas", "Conjunto de baldes personalizados", "Mochila personalizada de super-heróis"] },
-  { label: "Personalizados", images: productImages.personalizados, descriptions: ["Caixas laranja decoradas com dinossauros", "Caixas pirâmide com fitas verdes", "Caixas transparentes com tema de dinossauros", "Balde personalizado verde e laranja", "Caixinhas com personagens Baby Shark", "Caixa personalizada com astronauta", "Mesa com personalizados azuis e dourados", "Detalhe de caixa de astronauta", "Caixas com alças em tons de verde"] },
-  { label: "Amigurumis", images: productImages.amigurumis, descriptions: ["Guirlanda natalina de crochê", "Chaveiros de personagens em amigurumi", "Boneco de crochê com roupa azul e vermelha", "Móbile de berço com animais de crochê", "Quadro decorativo com ursinhos em amigurumi"] },
-] as const;
+export const categories = ["Cenários", "Lembrancinhas", "Personalizados", "Toppers", "Amigurumis"] as const;
 
-// Interleave categories so the initial gallery represents the range of real work.
-export const portfolioItems = Array.from({ length: Math.max(...portfolioGroups.map((group) => group.images.length)) }, (_, index) =>
-  portfolioGroups.flatMap((group) => index < group.images.length ? [{ src: group.images[index], category: group.label, alt: group.descriptions[index] }] : []),
-).flat();
+export type Photo = Omit<(typeof generatedPhotos)[number], "type"> & { type: "photo" };
+const photos: Photo[] = generatedPhotos.map((photo) => ({ ...photo, type: "photo" }));
+export type Video = {
+  id: string;
+  type: "video";
+  src: string;
+  poster: string;
+  captions?: string;
+  width: number;
+  height: number;
+  alt: string;
+  category: (typeof categories)[number];
+  work: string | null;
+  order: number | null;
+};
+
+export type PortfolioItem = Photo | Video;
+const videos: Video[] = [];
+const media: PortfolioItem[] = [...photos, ...videos];
+const featured = media.filter((item) => item.order !== null)
+  .sort((a, b) => Number(a.order) - Number(b.order));
+const remaining = media.filter((item) => item.order === null);
+const queues = categories.map((category) => remaining.filter((item) => item.category === category));
+
+export const portfolioItems: PortfolioItem[] = [
+  ...featured,
+  ...Array.from({ length: Math.max(...queues.map((queue) => queue.length)) }, (_, index) =>
+    queues.flatMap((queue) => queue[index] ? [queue[index]] : []),
+  ).flat(),
+];
+
+export const heroPhotos = featured.filter((item) => item.type === "photo").slice(0, 3);

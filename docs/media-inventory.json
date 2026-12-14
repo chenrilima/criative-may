@@ -1,0 +1,1094 @@
+[
+  {
+    "original": "public/images/amigurumis/0.webp",
+    "src": "/images/amigurumis/0.webp",
+    "status": "galeria",
+    "id": "amigurumis-0",
+    "variants": [
+      "/images/portfolio/amigurumis-0-aa6d973e3d-240.webp",
+      "/images/portfolio/amigurumis-0-aa6d973e3d-400.webp",
+      "/images/portfolio/amigurumis-0-aa6d973e3d-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/amigurumis/1.webp",
+    "src": "/images/amigurumis/1.webp",
+    "status": "galeria",
+    "id": "amigurumis-1",
+    "variants": [
+      "/images/portfolio/amigurumis-1-f0656854e5-240.webp",
+      "/images/portfolio/amigurumis-1-f0656854e5-400.webp",
+      "/images/portfolio/amigurumis-1-f0656854e5-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/amigurumis/2.webp",
+    "src": "/images/amigurumis/2.webp",
+    "status": "galeria",
+    "id": "amigurumis-2",
+    "variants": [
+      "/images/portfolio/amigurumis-2-75b26c39c3-240.webp",
+      "/images/portfolio/amigurumis-2-75b26c39c3-400.webp",
+      "/images/portfolio/amigurumis-2-75b26c39c3-640.webp",
+      "/images/portfolio/amigurumis-2-75b26c39c3-960.webp"
+    ]
+  },
+  {
+    "original": "public/images/amigurumis/3.webp",
+    "src": "/images/amigurumis/3.webp",
+    "status": "galeria",
+    "id": "amigurumis-3",
+    "variants": [
+      "/images/portfolio/amigurumis-3-774f73cf68-240.webp",
+      "/images/portfolio/amigurumis-3-774f73cf68-400.webp",
+      "/images/portfolio/amigurumis-3-774f73cf68-640.webp",
+      "/images/portfolio/amigurumis-3-774f73cf68-960.webp"
+    ]
+  },
+  {
+    "original": "public/images/amigurumis/4.webp",
+    "src": "/images/amigurumis/4.webp",
+    "status": "galeria",
+    "id": "amigurumis-4",
+    "variants": [
+      "/images/portfolio/amigurumis-4-cbfcb2b6ae-240.webp",
+      "/images/portfolio/amigurumis-4-cbfcb2b6ae-400.webp",
+      "/images/portfolio/amigurumis-4-cbfcb2b6ae-640.webp",
+      "/images/portfolio/amigurumis-4-cbfcb2b6ae-960.webp"
+    ]
+  },
+  {
+    "original": "public/images/cenarios/0.webp",
+    "src": "/images/cenarios/0.webp",
+    "status": "galeria",
+    "id": "cenarios-0",
+    "variants": [
+      "/images/portfolio/cenarios-0-271d58eb5f-240.webp",
+      "/images/portfolio/cenarios-0-271d58eb5f-400.webp",
+      "/images/portfolio/cenarios-0-271d58eb5f-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/cenarios/1.webp",
+    "src": "/images/cenarios/1.webp",
+    "status": "galeria",
+    "id": "cenarios-1",
+    "variants": [
+      "/images/portfolio/cenarios-1-0ded4d566e-240.webp",
+      "/images/portfolio/cenarios-1-0ded4d566e-400.webp",
+      "/images/portfolio/cenarios-1-0ded4d566e-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/cenarios/2.webp",
+    "src": "/images/cenarios/2.webp",
+    "status": "galeria",
+    "id": "cenarios-2",
+    "variants": [
+      "/images/portfolio/cenarios-2-084d799c69-240.webp",
+      "/images/portfolio/cenarios-2-084d799c69-400.webp",
+      "/images/portfolio/cenarios-2-084d799c69-640.webp",
+      "/images/portfolio/cenarios-2-084d799c69-960.webp"
+    ]
+  },
+  {
+    "original": "public/images/cenarios/3.webp",
+    "src": "/images/cenarios/3.webp",
+    "status": "galeria",
+    "id": "cenarios-3",
+    "variants": [
+      "/images/portfolio/cenarios-3-1e2249984c-240.webp",
+      "/images/portfolio/cenarios-3-1e2249984c-400.webp",
+      "/images/portfolio/cenarios-3-1e2249984c-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/cenarios/4.webp",
+    "src": "/images/cenarios/4.webp",
+    "status": "galeria",
+    "id": "cenarios-4",
+    "variants": [
+      "/images/portfolio/cenarios-4-1ba99f7df3-240.webp",
+      "/images/portfolio/cenarios-4-1ba99f7df3-400.webp",
+      "/images/portfolio/cenarios-4-1ba99f7df3-640.webp",
+      "/images/portfolio/cenarios-4-1ba99f7df3-960.webp"
+    ]
+  },
+  {
+    "original": "public/images/cenarios/5.webp",
+    "src": "/images/cenarios/5.webp",
+    "status": "galeria",
+    "id": "cenarios-5",
+    "variants": [
+      "/images/portfolio/cenarios-5-38e1603e35-240.webp",
+      "/images/portfolio/cenarios-5-38e1603e35-400.webp",
+      "/images/portfolio/cenarios-5-38e1603e35-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/cenarios/6.webp",
+    "src": "/images/cenarios/6.webp",
+    "status": "galeria",
+    "id": "cenarios-6",
+    "variants": [
+      "/images/portfolio/cenarios-6-5a2661e109-240.webp",
+      "/images/portfolio/cenarios-6-5a2661e109-400.webp",
+      "/images/portfolio/cenarios-6-5a2661e109-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/cenarios/7.webp",
+    "src": "/images/cenarios/7.webp",
+    "status": "galeria",
+    "id": "cenarios-7",
+    "variants": [
+      "/images/portfolio/cenarios-7-879406bda8-240.webp",
+      "/images/portfolio/cenarios-7-879406bda8-400.webp",
+      "/images/portfolio/cenarios-7-879406bda8-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/cenarios/8.webp",
+    "src": "/images/cenarios/8.webp",
+    "status": "galeria",
+    "id": "cenarios-8",
+    "variants": [
+      "/images/portfolio/cenarios-8-3ad043d1d3-240.webp",
+      "/images/portfolio/cenarios-8-3ad043d1d3-400.webp",
+      "/images/portfolio/cenarios-8-3ad043d1d3-640.webp",
+      "/images/portfolio/cenarios-8-3ad043d1d3-960.webp"
+    ]
+  },
+  {
+    "original": "public/images/cenarios/9.webp",
+    "src": "/images/cenarios/9.webp",
+    "status": "galeria",
+    "id": "cenarios-9",
+    "variants": [
+      "/images/portfolio/cenarios-9-6945fffaad-240.webp",
+      "/images/portfolio/cenarios-9-6945fffaad-400.webp",
+      "/images/portfolio/cenarios-9-6945fffaad-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/cenarios/10.webp",
+    "src": "/images/cenarios/10.webp",
+    "status": "galeria",
+    "id": "cenarios-10",
+    "variants": [
+      "/images/portfolio/cenarios-10-1ab3bb3b37-240.webp",
+      "/images/portfolio/cenarios-10-1ab3bb3b37-400.webp",
+      "/images/portfolio/cenarios-10-1ab3bb3b37-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/cenarios/11.webp",
+    "src": "/images/cenarios/11.webp",
+    "status": "galeria",
+    "id": "cenarios-11",
+    "variants": [
+      "/images/portfolio/cenarios-11-baebdd17ac-240.webp",
+      "/images/portfolio/cenarios-11-baebdd17ac-400.webp",
+      "/images/portfolio/cenarios-11-baebdd17ac-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/cenarios/12.webp",
+    "src": "/images/cenarios/12.webp",
+    "status": "galeria",
+    "id": "cenarios-12",
+    "variants": [
+      "/images/portfolio/cenarios-12-3065e51934-240.webp",
+      "/images/portfolio/cenarios-12-3065e51934-400.webp",
+      "/images/portfolio/cenarios-12-3065e51934-640.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.58.36.jpeg",
+    "src": "/images/eventos/boteco-29.jpeg",
+    "status": "galeria",
+    "id": "eventos-boteco-29",
+    "variants": [
+      "/images/portfolio/eventos-boteco-29-8376868335-240.webp",
+      "/images/portfolio/eventos-boteco-29-8376868335-400.webp",
+      "/images/portfolio/eventos-boteco-29-8376868335-640.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.58.36 (1).jpeg",
+    "src": "/images/eventos/boteco-30.jpeg",
+    "status": "galeria",
+    "id": "eventos-boteco-30",
+    "variants": [
+      "/images/portfolio/eventos-boteco-30-23309a0254-240.webp",
+      "/images/portfolio/eventos-boteco-30-23309a0254-400.webp",
+      "/images/portfolio/eventos-boteco-30-23309a0254-640.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.58.36 (2).jpeg",
+    "src": "/images/eventos/boteco-31.jpeg",
+    "status": "galeria",
+    "id": "eventos-boteco-31",
+    "variants": [
+      "/images/portfolio/eventos-boteco-31-859afa593e-240.webp",
+      "/images/portfolio/eventos-boteco-31-859afa593e-400.webp",
+      "/images/portfolio/eventos-boteco-31-859afa593e-640.webp",
+      "/images/portfolio/eventos-boteco-31-859afa593e-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.12.jpeg",
+    "src": "/images/eventos/casa-magica-01.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-01",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-01-65bc161866-240.webp",
+      "/images/portfolio/eventos-casa-magica-01-65bc161866-400.webp",
+      "/images/portfolio/eventos-casa-magica-01-65bc161866-640.webp",
+      "/images/portfolio/eventos-casa-magica-01-65bc161866-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.12 (1).jpeg",
+    "src": "/images/eventos/casa-magica-02.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-02",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-02-bb794998e5-240.webp",
+      "/images/portfolio/eventos-casa-magica-02-bb794998e5-400.webp",
+      "/images/portfolio/eventos-casa-magica-02-bb794998e5-640.webp",
+      "/images/portfolio/eventos-casa-magica-02-bb794998e5-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.12 (2).jpeg",
+    "src": "/images/eventos/casa-magica-03.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-03",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-03-cfa388648b-240.webp",
+      "/images/portfolio/eventos-casa-magica-03-cfa388648b-400.webp",
+      "/images/portfolio/eventos-casa-magica-03-cfa388648b-640.webp",
+      "/images/portfolio/eventos-casa-magica-03-cfa388648b-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.13.jpeg",
+    "src": "/images/eventos/casa-magica-04.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-04",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-04-c6171b4832-240.webp",
+      "/images/portfolio/eventos-casa-magica-04-c6171b4832-400.webp",
+      "/images/portfolio/eventos-casa-magica-04-c6171b4832-640.webp",
+      "/images/portfolio/eventos-casa-magica-04-c6171b4832-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.13 (1).jpeg",
+    "src": "/images/eventos/casa-magica-05.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-05",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-05-d9a0d12cdb-240.webp",
+      "/images/portfolio/eventos-casa-magica-05-d9a0d12cdb-400.webp",
+      "/images/portfolio/eventos-casa-magica-05-d9a0d12cdb-640.webp",
+      "/images/portfolio/eventos-casa-magica-05-d9a0d12cdb-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.13 (2).jpeg",
+    "src": "/images/eventos/casa-magica-06.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-06",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-06-02684ca9f8-240.webp",
+      "/images/portfolio/eventos-casa-magica-06-02684ca9f8-400.webp",
+      "/images/portfolio/eventos-casa-magica-06-02684ca9f8-640.webp",
+      "/images/portfolio/eventos-casa-magica-06-02684ca9f8-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.14.jpeg",
+    "src": "/images/eventos/casa-magica-07.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-07",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-07-1eaf30a1aa-240.webp",
+      "/images/portfolio/eventos-casa-magica-07-1eaf30a1aa-400.webp",
+      "/images/portfolio/eventos-casa-magica-07-1eaf30a1aa-640.webp",
+      "/images/portfolio/eventos-casa-magica-07-1eaf30a1aa-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.16.jpeg",
+    "src": "/images/eventos/casa-magica-08.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-08",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-08-cde141ae27-240.webp",
+      "/images/portfolio/eventos-casa-magica-08-cde141ae27-400.webp",
+      "/images/portfolio/eventos-casa-magica-08-cde141ae27-640.webp",
+      "/images/portfolio/eventos-casa-magica-08-cde141ae27-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.16 (1).jpeg",
+    "src": "/images/eventos/casa-magica-09.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-09",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-09-426bcc252c-240.webp",
+      "/images/portfolio/eventos-casa-magica-09-426bcc252c-400.webp",
+      "/images/portfolio/eventos-casa-magica-09-426bcc252c-640.webp",
+      "/images/portfolio/eventos-casa-magica-09-426bcc252c-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.16 (2).jpeg",
+    "src": "/images/eventos/casa-magica-10.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-10",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-10-67af0838c2-240.webp",
+      "/images/portfolio/eventos-casa-magica-10-67af0838c2-400.webp",
+      "/images/portfolio/eventos-casa-magica-10-67af0838c2-640.webp",
+      "/images/portfolio/eventos-casa-magica-10-67af0838c2-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.16 (3).jpeg",
+    "src": "/images/eventos/casa-magica-11.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-11",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-11-109c885eff-240.webp",
+      "/images/portfolio/eventos-casa-magica-11-109c885eff-400.webp",
+      "/images/portfolio/eventos-casa-magica-11-109c885eff-640.webp",
+      "/images/portfolio/eventos-casa-magica-11-109c885eff-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.16 (4).jpeg",
+    "src": "/images/eventos/casa-magica-12.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-12",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-12-d7cf9650df-240.webp",
+      "/images/portfolio/eventos-casa-magica-12-d7cf9650df-400.webp",
+      "/images/portfolio/eventos-casa-magica-12-d7cf9650df-640.webp",
+      "/images/portfolio/eventos-casa-magica-12-d7cf9650df-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.17.jpeg",
+    "src": "/images/eventos/casa-magica-13.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-13",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-13-a0e199f619-240.webp",
+      "/images/portfolio/eventos-casa-magica-13-a0e199f619-400.webp",
+      "/images/portfolio/eventos-casa-magica-13-a0e199f619-640.webp",
+      "/images/portfolio/eventos-casa-magica-13-a0e199f619-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.17 (1).jpeg",
+    "src": "/images/eventos/casa-magica-14.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-14",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-14-4d6e67228f-240.webp",
+      "/images/portfolio/eventos-casa-magica-14-4d6e67228f-400.webp",
+      "/images/portfolio/eventos-casa-magica-14-4d6e67228f-640.webp",
+      "/images/portfolio/eventos-casa-magica-14-4d6e67228f-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.17 (2).jpeg",
+    "src": "/images/eventos/casa-magica-15.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-15",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-15-de1dff9cf8-240.webp",
+      "/images/portfolio/eventos-casa-magica-15-de1dff9cf8-400.webp",
+      "/images/portfolio/eventos-casa-magica-15-de1dff9cf8-640.webp",
+      "/images/portfolio/eventos-casa-magica-15-de1dff9cf8-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.17 (3).jpeg",
+    "src": "/images/eventos/casa-magica-16.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-16",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-16-10ac78100b-240.webp",
+      "/images/portfolio/eventos-casa-magica-16-10ac78100b-400.webp",
+      "/images/portfolio/eventos-casa-magica-16-10ac78100b-640.webp",
+      "/images/portfolio/eventos-casa-magica-16-10ac78100b-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.21.jpeg",
+    "src": "/images/eventos/casa-magica-17.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-17",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-17-f5d9ec6a89-240.webp",
+      "/images/portfolio/eventos-casa-magica-17-f5d9ec6a89-400.webp",
+      "/images/portfolio/eventos-casa-magica-17-f5d9ec6a89-640.webp",
+      "/images/portfolio/eventos-casa-magica-17-f5d9ec6a89-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.22.jpeg",
+    "src": "/images/eventos/casa-magica-18.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-18",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-18-f67fa181ee-240.webp",
+      "/images/portfolio/eventos-casa-magica-18-f67fa181ee-400.webp",
+      "/images/portfolio/eventos-casa-magica-18-f67fa181ee-640.webp",
+      "/images/portfolio/eventos-casa-magica-18-f67fa181ee-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.23.jpeg",
+    "src": "/images/eventos/casa-magica-19.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-19",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-19-8ced76f69d-240.webp",
+      "/images/portfolio/eventos-casa-magica-19-8ced76f69d-400.webp",
+      "/images/portfolio/eventos-casa-magica-19-8ced76f69d-640.webp",
+      "/images/portfolio/eventos-casa-magica-19-8ced76f69d-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.23 (1).jpeg",
+    "src": "/images/eventos/casa-magica-20.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-20",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-20-43afa05c7c-240.webp",
+      "/images/portfolio/eventos-casa-magica-20-43afa05c7c-400.webp",
+      "/images/portfolio/eventos-casa-magica-20-43afa05c7c-640.webp",
+      "/images/portfolio/eventos-casa-magica-20-43afa05c7c-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.23 (2).jpeg",
+    "src": "/images/eventos/casa-magica-21.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-21",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-21-b0c409e89b-240.webp",
+      "/images/portfolio/eventos-casa-magica-21-b0c409e89b-400.webp",
+      "/images/portfolio/eventos-casa-magica-21-b0c409e89b-640.webp",
+      "/images/portfolio/eventos-casa-magica-21-b0c409e89b-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.23 (3).jpeg",
+    "src": "/images/eventos/casa-magica-22.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-22",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-22-c91a4e136e-240.webp",
+      "/images/portfolio/eventos-casa-magica-22-c91a4e136e-400.webp",
+      "/images/portfolio/eventos-casa-magica-22-c91a4e136e-640.webp",
+      "/images/portfolio/eventos-casa-magica-22-c91a4e136e-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.23 (4).jpeg",
+    "src": "/images/eventos/casa-magica-23.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-23",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-23-4061bd7d19-240.webp",
+      "/images/portfolio/eventos-casa-magica-23-4061bd7d19-400.webp",
+      "/images/portfolio/eventos-casa-magica-23-4061bd7d19-640.webp",
+      "/images/portfolio/eventos-casa-magica-23-4061bd7d19-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.24.jpeg",
+    "src": "/images/eventos/casa-magica-24.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-24",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-24-4a959a4a21-240.webp",
+      "/images/portfolio/eventos-casa-magica-24-4a959a4a21-400.webp",
+      "/images/portfolio/eventos-casa-magica-24-4a959a4a21-640.webp",
+      "/images/portfolio/eventos-casa-magica-24-4a959a4a21-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.53.25.jpeg",
+    "src": "/images/eventos/casa-magica-25.jpeg",
+    "status": "galeria",
+    "id": "eventos-casa-magica-25",
+    "variants": [
+      "/images/portfolio/eventos-casa-magica-25-59d5f5fd68-240.webp",
+      "/images/portfolio/eventos-casa-magica-25-59d5f5fd68-400.webp",
+      "/images/portfolio/eventos-casa-magica-25-59d5f5fd68-640.webp",
+      "/images/portfolio/eventos-casa-magica-25-59d5f5fd68-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.58.35.jpeg",
+    "src": "/images/eventos/floral-26.jpeg",
+    "status": "galeria",
+    "id": "eventos-floral-26",
+    "variants": [
+      "/images/portfolio/eventos-floral-26-df1d13d265-240.webp",
+      "/images/portfolio/eventos-floral-26-df1d13d265-400.webp",
+      "/images/portfolio/eventos-floral-26-df1d13d265-640.webp",
+      "/images/portfolio/eventos-floral-26-df1d13d265-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.58.35 (1).jpeg",
+    "src": "/images/eventos/floral-27.jpeg",
+    "status": "galeria",
+    "id": "eventos-floral-27",
+    "variants": [
+      "/images/portfolio/eventos-floral-27-9a2f7a62eb-240.webp",
+      "/images/portfolio/eventos-floral-27-9a2f7a62eb-400.webp",
+      "/images/portfolio/eventos-floral-27-9a2f7a62eb-640.webp",
+      "/images/portfolio/eventos-floral-27-9a2f7a62eb-960.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.58.35 (2).jpeg",
+    "src": "/images/eventos/floral-28.jpeg",
+    "status": "galeria",
+    "id": "eventos-floral-28",
+    "variants": [
+      "/images/portfolio/eventos-floral-28-b1a0181a5f-240.webp",
+      "/images/portfolio/eventos-floral-28-b1a0181a5f-400.webp",
+      "/images/portfolio/eventos-floral-28-b1a0181a5f-640.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.58.36 (3).jpeg",
+    "src": "/images/eventos/floral-32.jpeg",
+    "status": "galeria",
+    "id": "eventos-floral-32",
+    "variants": [
+      "/images/portfolio/eventos-floral-32-d3be77eca8-240.webp",
+      "/images/portfolio/eventos-floral-32-d3be77eca8-400.webp",
+      "/images/portfolio/eventos-floral-32-d3be77eca8-640.webp"
+    ]
+  },
+  {
+    "original": "WhatsApp Image 2026-12-14 at 09.58.36 (4).jpeg",
+    "src": "/images/eventos/floral-33.jpeg",
+    "status": "galeria",
+    "id": "eventos-floral-33",
+    "variants": [
+      "/images/portfolio/eventos-floral-33-ae5e2ba5f7-240.webp",
+      "/images/portfolio/eventos-floral-33-ae5e2ba5f7-400.webp",
+      "/images/portfolio/eventos-floral-33-ae5e2ba5f7-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/0.webp",
+    "src": "/images/lembrancinhas/0.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-0",
+    "variants": [
+      "/images/portfolio/lembrancinhas-0-9495c092e8-240.webp",
+      "/images/portfolio/lembrancinhas-0-9495c092e8-400.webp",
+      "/images/portfolio/lembrancinhas-0-9495c092e8-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/1.webp",
+    "src": "/images/lembrancinhas/1.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-1",
+    "variants": [
+      "/images/portfolio/lembrancinhas-1-38512b3832-240.webp",
+      "/images/portfolio/lembrancinhas-1-38512b3832-400.webp",
+      "/images/portfolio/lembrancinhas-1-38512b3832-640.webp",
+      "/images/portfolio/lembrancinhas-1-38512b3832-960.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/2.webp",
+    "src": "/images/lembrancinhas/2.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-2",
+    "variants": [
+      "/images/portfolio/lembrancinhas-2-1643c1c7ac-240.webp",
+      "/images/portfolio/lembrancinhas-2-1643c1c7ac-400.webp",
+      "/images/portfolio/lembrancinhas-2-1643c1c7ac-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/3.webp",
+    "src": "/images/lembrancinhas/3.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-3",
+    "variants": [
+      "/images/portfolio/lembrancinhas-3-080a219391-240.webp",
+      "/images/portfolio/lembrancinhas-3-080a219391-400.webp",
+      "/images/portfolio/lembrancinhas-3-080a219391-640.webp",
+      "/images/portfolio/lembrancinhas-3-080a219391-960.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/4.webp",
+    "src": "/images/lembrancinhas/4.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-4",
+    "variants": [
+      "/images/portfolio/lembrancinhas-4-ac7a3bedcc-240.webp",
+      "/images/portfolio/lembrancinhas-4-ac7a3bedcc-400.webp",
+      "/images/portfolio/lembrancinhas-4-ac7a3bedcc-640.webp",
+      "/images/portfolio/lembrancinhas-4-ac7a3bedcc-960.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/5.webp",
+    "src": "/images/lembrancinhas/5.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-5",
+    "variants": [
+      "/images/portfolio/lembrancinhas-5-c6311f34db-240.webp",
+      "/images/portfolio/lembrancinhas-5-c6311f34db-400.webp",
+      "/images/portfolio/lembrancinhas-5-c6311f34db-640.webp",
+      "/images/portfolio/lembrancinhas-5-c6311f34db-960.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/6.webp",
+    "src": "/images/lembrancinhas/6.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-6",
+    "variants": [
+      "/images/portfolio/lembrancinhas-6-c0c9e83a6a-240.webp",
+      "/images/portfolio/lembrancinhas-6-c0c9e83a6a-400.webp",
+      "/images/portfolio/lembrancinhas-6-c0c9e83a6a-640.webp",
+      "/images/portfolio/lembrancinhas-6-c0c9e83a6a-960.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/7.webp",
+    "src": "/images/lembrancinhas/7.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-7",
+    "variants": [
+      "/images/portfolio/lembrancinhas-7-185c95b4c1-240.webp",
+      "/images/portfolio/lembrancinhas-7-185c95b4c1-400.webp",
+      "/images/portfolio/lembrancinhas-7-185c95b4c1-640.webp",
+      "/images/portfolio/lembrancinhas-7-185c95b4c1-960.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/8.webp",
+    "src": "/images/lembrancinhas/8.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-8",
+    "variants": [
+      "/images/portfolio/lembrancinhas-8-49d0bcfb5c-240.webp",
+      "/images/portfolio/lembrancinhas-8-49d0bcfb5c-400.webp",
+      "/images/portfolio/lembrancinhas-8-49d0bcfb5c-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/9.webp",
+    "src": "/images/lembrancinhas/9.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-9",
+    "variants": [
+      "/images/portfolio/lembrancinhas-9-ddad08310c-240.webp",
+      "/images/portfolio/lembrancinhas-9-ddad08310c-400.webp",
+      "/images/portfolio/lembrancinhas-9-ddad08310c-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/10.webp",
+    "src": "/images/lembrancinhas/10.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-10",
+    "variants": [
+      "/images/portfolio/lembrancinhas-10-baa44d0152-240.webp",
+      "/images/portfolio/lembrancinhas-10-baa44d0152-400.webp",
+      "/images/portfolio/lembrancinhas-10-baa44d0152-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/11.webp",
+    "src": "/images/lembrancinhas/11.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-11",
+    "variants": [
+      "/images/portfolio/lembrancinhas-11-c2f1768166-240.webp",
+      "/images/portfolio/lembrancinhas-11-c2f1768166-400.webp",
+      "/images/portfolio/lembrancinhas-11-c2f1768166-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/12.webp",
+    "src": "/images/lembrancinhas/12.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-12",
+    "variants": [
+      "/images/portfolio/lembrancinhas-12-60c3898796-240.webp",
+      "/images/portfolio/lembrancinhas-12-60c3898796-400.webp",
+      "/images/portfolio/lembrancinhas-12-60c3898796-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/13.webp",
+    "src": "/images/lembrancinhas/13.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-13",
+    "variants": [
+      "/images/portfolio/lembrancinhas-13-74a20ff00b-240.webp",
+      "/images/portfolio/lembrancinhas-13-74a20ff00b-400.webp",
+      "/images/portfolio/lembrancinhas-13-74a20ff00b-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/14.webp",
+    "src": "/images/lembrancinhas/14.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-14",
+    "variants": [
+      "/images/portfolio/lembrancinhas-14-465d2d18c4-240.webp",
+      "/images/portfolio/lembrancinhas-14-465d2d18c4-400.webp",
+      "/images/portfolio/lembrancinhas-14-465d2d18c4-640.webp",
+      "/images/portfolio/lembrancinhas-14-465d2d18c4-960.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/15.webp",
+    "src": "/images/lembrancinhas/15.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-15",
+    "variants": [
+      "/images/portfolio/lembrancinhas-15-6db736bd69-240.webp",
+      "/images/portfolio/lembrancinhas-15-6db736bd69-400.webp",
+      "/images/portfolio/lembrancinhas-15-6db736bd69-640.webp",
+      "/images/portfolio/lembrancinhas-15-6db736bd69-960.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/16.webp",
+    "src": "/images/lembrancinhas/16.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-16",
+    "variants": [
+      "/images/portfolio/lembrancinhas-16-f5ad9b3597-240.webp",
+      "/images/portfolio/lembrancinhas-16-f5ad9b3597-400.webp",
+      "/images/portfolio/lembrancinhas-16-f5ad9b3597-640.webp",
+      "/images/portfolio/lembrancinhas-16-f5ad9b3597-960.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/17.webp",
+    "src": "/images/lembrancinhas/17.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-17",
+    "variants": [
+      "/images/portfolio/lembrancinhas-17-ff4d712cd4-240.webp",
+      "/images/portfolio/lembrancinhas-17-ff4d712cd4-400.webp",
+      "/images/portfolio/lembrancinhas-17-ff4d712cd4-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/18.webp",
+    "src": "/images/lembrancinhas/18.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-18",
+    "variants": [
+      "/images/portfolio/lembrancinhas-18-9537323a9c-240.webp",
+      "/images/portfolio/lembrancinhas-18-9537323a9c-400.webp",
+      "/images/portfolio/lembrancinhas-18-9537323a9c-640.webp",
+      "/images/portfolio/lembrancinhas-18-9537323a9c-960.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/19.webp",
+    "src": "/images/lembrancinhas/19.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-19",
+    "variants": [
+      "/images/portfolio/lembrancinhas-19-50b55c5d81-240.webp",
+      "/images/portfolio/lembrancinhas-19-50b55c5d81-400.webp",
+      "/images/portfolio/lembrancinhas-19-50b55c5d81-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/20.webp",
+    "src": "/images/lembrancinhas/20.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-20",
+    "variants": [
+      "/images/portfolio/lembrancinhas-20-9c96302a16-240.webp",
+      "/images/portfolio/lembrancinhas-20-9c96302a16-400.webp",
+      "/images/portfolio/lembrancinhas-20-9c96302a16-640.webp",
+      "/images/portfolio/lembrancinhas-20-9c96302a16-960.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/21.webp",
+    "src": "/images/lembrancinhas/21.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-21",
+    "variants": [
+      "/images/portfolio/lembrancinhas-21-7bc2e87777-240.webp",
+      "/images/portfolio/lembrancinhas-21-7bc2e87777-400.webp",
+      "/images/portfolio/lembrancinhas-21-7bc2e87777-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/lembrancinhas/22.webp",
+    "src": "/images/lembrancinhas/22.webp",
+    "status": "galeria",
+    "id": "lembrancinhas-22",
+    "variants": [
+      "/images/portfolio/lembrancinhas-22-81a3d38416-240.webp",
+      "/images/portfolio/lembrancinhas-22-81a3d38416-400.webp",
+      "/images/portfolio/lembrancinhas-22-81a3d38416-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/personalizados/0.webp",
+    "src": "/images/personalizados/0.webp",
+    "status": "duplicata binária",
+    "canonical": "/images/lembrancinhas/9.webp",
+    "id": "lembrancinhas-9"
+  },
+  {
+    "original": "public/images/personalizados/1.webp",
+    "src": "/images/personalizados/1.webp",
+    "status": "galeria",
+    "id": "personalizados-1",
+    "variants": [
+      "/images/portfolio/personalizados-1-2ed36ec787-240.webp",
+      "/images/portfolio/personalizados-1-2ed36ec787-400.webp",
+      "/images/portfolio/personalizados-1-2ed36ec787-640.webp",
+      "/images/portfolio/personalizados-1-2ed36ec787-960.webp"
+    ]
+  },
+  {
+    "original": "public/images/personalizados/2.webp",
+    "src": "/images/personalizados/2.webp",
+    "status": "duplicata binária",
+    "canonical": "/images/lembrancinhas/7.webp",
+    "id": "lembrancinhas-7"
+  },
+  {
+    "original": "public/images/personalizados/3.webp",
+    "src": "/images/personalizados/3.webp",
+    "status": "galeria",
+    "id": "personalizados-3",
+    "variants": [
+      "/images/portfolio/personalizados-3-49767cde8e-240.webp",
+      "/images/portfolio/personalizados-3-49767cde8e-400.webp",
+      "/images/portfolio/personalizados-3-49767cde8e-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/personalizados/4.webp",
+    "src": "/images/personalizados/4.webp",
+    "status": "galeria",
+    "id": "personalizados-4",
+    "variants": [
+      "/images/portfolio/personalizados-4-9e4118b0b3-240.webp",
+      "/images/portfolio/personalizados-4-9e4118b0b3-400.webp",
+      "/images/portfolio/personalizados-4-9e4118b0b3-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/personalizados/5.webp",
+    "src": "/images/personalizados/5.webp",
+    "status": "galeria",
+    "id": "personalizados-5",
+    "variants": [
+      "/images/portfolio/personalizados-5-b596d8c94a-240.webp",
+      "/images/portfolio/personalizados-5-b596d8c94a-400.webp",
+      "/images/portfolio/personalizados-5-b596d8c94a-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/personalizados/6.webp",
+    "src": "/images/personalizados/6.webp",
+    "status": "galeria",
+    "id": "personalizados-6",
+    "variants": [
+      "/images/portfolio/personalizados-6-e37e490869-240.webp",
+      "/images/portfolio/personalizados-6-e37e490869-400.webp",
+      "/images/portfolio/personalizados-6-e37e490869-640.webp",
+      "/images/portfolio/personalizados-6-e37e490869-960.webp"
+    ]
+  },
+  {
+    "original": "public/images/personalizados/7.webp",
+    "src": "/images/personalizados/7.webp",
+    "status": "galeria",
+    "id": "personalizados-7",
+    "variants": [
+      "/images/portfolio/personalizados-7-27c8588ff5-240.webp",
+      "/images/portfolio/personalizados-7-27c8588ff5-400.webp",
+      "/images/portfolio/personalizados-7-27c8588ff5-640.webp",
+      "/images/portfolio/personalizados-7-27c8588ff5-960.webp"
+    ]
+  },
+  {
+    "original": "public/images/personalizados/8.webp",
+    "src": "/images/personalizados/8.webp",
+    "status": "galeria",
+    "id": "personalizados-8",
+    "variants": [
+      "/images/portfolio/personalizados-8-b95faf95a4-240.webp",
+      "/images/portfolio/personalizados-8-b95faf95a4-400.webp",
+      "/images/portfolio/personalizados-8-b95faf95a4-640.webp",
+      "/images/portfolio/personalizados-8-b95faf95a4-960.webp"
+    ]
+  },
+  {
+    "original": "public/images/personalizados/9.webp",
+    "src": "/images/personalizados/9.webp",
+    "status": "galeria",
+    "id": "personalizados-9",
+    "variants": [
+      "/images/portfolio/personalizados-9-d1a7825544-240.webp",
+      "/images/portfolio/personalizados-9-d1a7825544-400.webp",
+      "/images/portfolio/personalizados-9-d1a7825544-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/toppers/0.webp",
+    "src": "/images/toppers/0.webp",
+    "status": "galeria",
+    "id": "toppers-0",
+    "variants": [
+      "/images/portfolio/toppers-0-04d8089679-240.webp",
+      "/images/portfolio/toppers-0-04d8089679-400.webp",
+      "/images/portfolio/toppers-0-04d8089679-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/toppers/1.webp",
+    "src": "/images/toppers/1.webp",
+    "status": "galeria",
+    "id": "toppers-1",
+    "variants": [
+      "/images/portfolio/toppers-1-da5ceb838c-240.webp",
+      "/images/portfolio/toppers-1-da5ceb838c-400.webp",
+      "/images/portfolio/toppers-1-da5ceb838c-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/toppers/2.webp",
+    "src": "/images/toppers/2.webp",
+    "status": "galeria",
+    "id": "toppers-2",
+    "variants": [
+      "/images/portfolio/toppers-2-64fa4d73c9-240.webp",
+      "/images/portfolio/toppers-2-64fa4d73c9-400.webp",
+      "/images/portfolio/toppers-2-64fa4d73c9-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/toppers/3.webp",
+    "src": "/images/toppers/3.webp",
+    "status": "galeria",
+    "id": "toppers-3",
+    "variants": [
+      "/images/portfolio/toppers-3-ec4d9fbaae-240.webp",
+      "/images/portfolio/toppers-3-ec4d9fbaae-400.webp",
+      "/images/portfolio/toppers-3-ec4d9fbaae-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/toppers/4.webp",
+    "src": "/images/toppers/4.webp",
+    "status": "galeria",
+    "id": "toppers-4",
+    "variants": [
+      "/images/portfolio/toppers-4-51f31104d0-240.webp",
+      "/images/portfolio/toppers-4-51f31104d0-400.webp",
+      "/images/portfolio/toppers-4-51f31104d0-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/toppers/5.webp",
+    "src": "/images/toppers/5.webp",
+    "status": "galeria",
+    "id": "toppers-5",
+    "variants": [
+      "/images/portfolio/toppers-5-187675d5d9-240.webp",
+      "/images/portfolio/toppers-5-187675d5d9-400.webp",
+      "/images/portfolio/toppers-5-187675d5d9-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/toppers/6.webp",
+    "src": "/images/toppers/6.webp",
+    "status": "galeria",
+    "id": "toppers-6",
+    "variants": [
+      "/images/portfolio/toppers-6-3b6c76c45c-240.webp",
+      "/images/portfolio/toppers-6-3b6c76c45c-400.webp",
+      "/images/portfolio/toppers-6-3b6c76c45c-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/hero/0.webp",
+    "src": "/images/hero/0.webp",
+    "status": "duplicata binária",
+    "canonical": "/images/cenarios/3.webp",
+    "id": "cenarios-3"
+  },
+  {
+    "original": "public/images/hero/1.webp",
+    "src": "/images/hero/1.webp",
+    "status": "duplicata binária",
+    "canonical": "/images/toppers/0.webp",
+    "id": "toppers-0"
+  },
+  {
+    "original": "public/images/hero/2.webp",
+    "src": "/images/hero/2.webp",
+    "status": "duplicata binária",
+    "canonical": "/images/amigurumis/4.webp",
+    "id": "amigurumis-4"
+  },
+  {
+    "original": "public/images/hero/3.webp",
+    "src": "/images/hero/3.webp",
+    "status": "duplicata binária",
+    "canonical": "/images/personalizados/3.webp",
+    "id": "personalizados-3"
+  },
+  {
+    "original": "public/images/hero/4.webp",
+    "src": "/images/hero/4.webp",
+    "status": "duplicata binária",
+    "canonical": "/images/lembrancinhas/14.webp",
+    "id": "lembrancinhas-14"
+  },
+  {
+    "original": "public/images/logo/criative-may-cropped.webp",
+    "src": "/images/logo/criative-may-cropped.webp",
+    "status": "identidade visual"
+  },
+  {
+    "original": "public/images/logo/criative-may.png",
+    "src": "/images/logo/criative-may.png",
+    "status": "identidade visual"
+  },
+  {
+    "original": "public/images/eventos/floral-26.jpeg",
+    "src": "/images/partilha.jpg",
+    "status": "derivada para compartilhamento"
+  }
+]
