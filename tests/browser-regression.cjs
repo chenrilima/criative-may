@@ -77,7 +77,8 @@ async function run() {
     assert.equal(await page.evaluate(() => window.scrollY), scrollY);
     assert.equal(await page.evaluate(() => getComputedStyle(document.documentElement).overflow), "visible");
 
-    for (const category of ["Cenários", "Lembrancinhas", "Personalizados", "Toppers", "Amigurumis", "Todos"]) {
+    assert.equal(await page.getByRole("button", { name: "Lembrancinhas", exact: true }).count(), 0);
+    for (const category of ["Cenários", "Personalizados", "Toppers", "Amigurumis", "Todos"]) {
       const filter = page.getByRole("button", { name: category, exact: true });
       await filter.click();
       assert.equal(await filter.getAttribute("aria-pressed"), "true");
@@ -90,6 +91,19 @@ async function run() {
         assert.equal(await tiles.nth(before).evaluate((node) => document.activeElement === node), true);
       }
       assert.equal(await tiles.count(), expected);
+      if (category === "Cenários") {
+        const newPhotos = photos.filter(({ work }) => work === "Show do Pedro");
+        assert.equal(newPhotos.length, 4);
+        for (const photo of newPhotos) {
+          const tile = grid.getByRole("button", { name: `Ampliar: ${photo.alt}`, exact: true });
+          await tile.click();
+          const image = dialog.locator("img");
+          assert.equal(await image.getAttribute("src"), photo.src);
+          await image.evaluate((img) => img.decode());
+          await page.keyboard.press("Escape");
+          await dialog.waitFor({ state: "hidden" });
+        }
+      }
     }
 
     const available = await grid.locator("img").evaluateAll((images) => images.map((img) => img.alt));

@@ -7,6 +7,10 @@ const root = "public";
 const details = JSON.parse(await readFile("data/media-details.json", "utf8"));
 const directory = "/images/portfolio";
 const widths = [240, 400, 640, 960];
+const socialImages = {
+  "/images/partilha.jpg": "public/images/eventos/floral-26.jpeg",
+  "/images/partilha-cenario-dinossauros.jpg": "public/images/cenarios/8.webp",
+};
 await mkdir(root + directory, { recursive: true });
 
 const all = await readdir(root + "/images", { recursive: true });
@@ -23,8 +27,8 @@ let incomplete = false;
 for (const src of sources) {
   const info = details[src];
   const original = info?.original ?? root + src;
-  if (src === "/images/partilha.jpg") {
-    inventory.push({ original: "public/images/eventos/floral-26.jpeg", src, status: "derivada para compartilhamento" });
+  if (socialImages[src]) {
+    inventory.push({ original: socialImages[src], src, status: "derivada para compartilhamento" });
     continue;
   }
   if (src.startsWith("/images/logo/")) {

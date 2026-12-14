@@ -186,6 +186,39 @@
     "order": null
   },
   {
+    "id": "cenarios-1-show-do-pedro-frontal",
+    "type": "photo",
+    "src": "/images/cenarios/1-show-do-pedro-frontal.jpeg",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      {
+        "url": "/images/portfolio/cenarios-1-show-do-pedro-frontal-f27754148f-240.webp",
+        "width": 240
+      },
+      {
+        "url": "/images/portfolio/cenarios-1-show-do-pedro-frontal-f27754148f-400.webp",
+        "width": 400
+      },
+      {
+        "url": "/images/portfolio/cenarios-1-show-do-pedro-frontal-f27754148f-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/portfolio/cenarios-1-show-do-pedro-frontal-f27754148f-960.webp",
+        "width": 960
+      },
+      {
+        "url": "/images/cenarios/1-show-do-pedro-frontal.jpeg",
+        "width": 1200
+      }
+    ],
+    "alt": "Vista frontal do Show do Pedro, com painel musical, mesas de madeira e número três iluminado",
+    "category": "Cenários",
+    "work": "Show do Pedro",
+    "order": null
+  },
+  {
     "id": "cenarios-1",
     "type": "photo",
     "src": "/images/cenarios/1.webp",
@@ -339,6 +372,39 @@
     "order": null
   },
   {
+    "id": "cenarios-6-show-do-pedro-lateral",
+    "type": "photo",
+    "src": "/images/cenarios/6-show-do-pedro-lateral.jpeg",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      {
+        "url": "/images/portfolio/cenarios-6-show-do-pedro-lateral-29791eda7d-240.webp",
+        "width": 240
+      },
+      {
+        "url": "/images/portfolio/cenarios-6-show-do-pedro-lateral-29791eda7d-400.webp",
+        "width": 400
+      },
+      {
+        "url": "/images/portfolio/cenarios-6-show-do-pedro-lateral-29791eda7d-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/portfolio/cenarios-6-show-do-pedro-lateral-29791eda7d-960.webp",
+        "width": 960
+      },
+      {
+        "url": "/images/cenarios/6-show-do-pedro-lateral.jpeg",
+        "width": 1200
+      }
+    ],
+    "alt": "Vista lateral das mesas de madeira do Show do Pedro, com displays de instrumentos e balões",
+    "category": "Cenários",
+    "work": "Show do Pedro",
+    "order": null
+  },
+  {
     "id": "cenarios-6",
     "type": "photo",
     "src": "/images/cenarios/6.webp",
@@ -488,6 +554,39 @@
     "order": null
   },
   {
+    "id": "cenarios-11-show-do-pedro-mesas",
+    "type": "photo",
+    "src": "/images/cenarios/11-show-do-pedro-mesas.jpeg",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      {
+        "url": "/images/portfolio/cenarios-11-show-do-pedro-mesas-5f59541644-240.webp",
+        "width": 240
+      },
+      {
+        "url": "/images/portfolio/cenarios-11-show-do-pedro-mesas-5f59541644-400.webp",
+        "width": 400
+      },
+      {
+        "url": "/images/portfolio/cenarios-11-show-do-pedro-mesas-5f59541644-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/portfolio/cenarios-11-show-do-pedro-mesas-5f59541644-960.webp",
+        "width": 960
+      },
+      {
+        "url": "/images/cenarios/11-show-do-pedro-mesas.jpeg",
+        "width": 1200
+      }
+    ],
+    "alt": "Mesas do Show do Pedro com pedestais coloridos, teclado decorativo e balões sob o tampo",
+    "category": "Cenários",
+    "work": "Show do Pedro",
+    "order": null
+  },
+  {
     "id": "cenarios-11",
     "type": "photo",
     "src": "/images/cenarios/11.webp",
@@ -544,6 +643,39 @@
     "category": "Cenários",
     "work": null,
     "order": null
+  },
+  {
+    "id": "cenarios-show-do-pedro-montagem",
+    "type": "photo",
+    "src": "/images/cenarios/show-do-pedro-montagem.jpeg",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      {
+        "url": "/images/portfolio/cenarios-show-do-pedro-montagem-0a1a416277-240.webp",
+        "width": 240
+      },
+      {
+        "url": "/images/portfolio/cenarios-show-do-pedro-montagem-0a1a416277-400.webp",
+        "width": 400
+      },
+      {
+        "url": "/images/portfolio/cenarios-show-do-pedro-montagem-0a1a416277-640.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/portfolio/cenarios-show-do-pedro-montagem-0a1a416277-960.webp",
+        "width": 960
+      },
+      {
+        "url": "/images/cenarios/show-do-pedro-montagem.jpeg",
+        "width": 1200
+      }
+    ],
+    "alt": "Montagem completa do Show do Pedro, com violão decorativo, duas mesas e balões coloridos",
+    "category": "Cenários",
+    "work": "Show do Pedro",
+    "order": 4.5
   },
   {
     "id": "eventos-boteco-29",
@@ -764,7 +896,7 @@
       }
     ],
     "alt": "Sacolas coloridas personalizadas com laço azul",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": "A Casa Mágica da Gabby",
     "order": null
   },
@@ -797,7 +929,7 @@
       }
     ],
     "alt": "Fileira de sacolas com estampa da casa temática",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": "A Casa Mágica da Gabby",
     "order": null
   },
@@ -1160,7 +1292,7 @@
       }
     ],
     "alt": "Tubetes de doces com apliques dos personagens",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": "A Casa Mágica da Gabby",
     "order": null
   },
@@ -1193,7 +1325,7 @@
       }
     ],
     "alt": "Caixas rosa com número cinco e apliques de gatinhos",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": "A Casa Mágica da Gabby",
     "order": null
   },
@@ -1259,7 +1391,7 @@
       }
     ],
     "alt": "Caixas em formato de casa com telhado rosa",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": "A Casa Mágica da Gabby",
     "order": null
   },
@@ -1424,7 +1556,7 @@
       }
     ],
     "alt": "Caixinhas com alças, apliques e faixas em tons pastel",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": "A Casa Mágica da Gabby",
     "order": 3
   },
@@ -1610,7 +1742,7 @@
       }
     ],
     "alt": "Lembrancinhas cilíndricas com estampa floral",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": "Aniversário floral",
     "order": null
   },
@@ -1639,7 +1771,7 @@
       }
     ],
     "alt": "Lembrancinha azul da Patrulha Canina",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },
@@ -1672,7 +1804,7 @@
       }
     ],
     "alt": "Tubos personalizados com dinossauros",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },
@@ -1701,7 +1833,7 @@
       }
     ],
     "alt": "Lembrancinhas em formato de pirâmide",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },
@@ -1734,7 +1866,7 @@
       }
     ],
     "alt": "Balde rosa personalizado para aniversário",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },
@@ -1767,7 +1899,7 @@
       }
     ],
     "alt": "Lembrancinha de astronauta com balão azul",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },
@@ -1800,7 +1932,7 @@
       }
     ],
     "alt": "Composição de lembrancinhas em verde e laranja",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },
@@ -1833,7 +1965,7 @@
       }
     ],
     "alt": "Lembrancinhas azuis dispostas na mesa",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },
@@ -1866,7 +1998,7 @@
       }
     ],
     "alt": "Caixas transparentes personalizadas com dinossauros",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },
@@ -1895,7 +2027,7 @@
       }
     ],
     "alt": "Lembrancinha com estampa de super-heróis",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },
@@ -1924,7 +2056,7 @@
       }
     ],
     "alt": "Caixas laranja com dinossauros",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },
@@ -1953,7 +2085,7 @@
       }
     ],
     "alt": "Lembrancinhas do Homem-Aranha",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },
@@ -1982,7 +2114,7 @@
       }
     ],
     "alt": "Balde de praia personalizado",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },
@@ -2011,7 +2143,7 @@
       }
     ],
     "alt": "Copo verde personalizado",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },
@@ -2040,7 +2172,7 @@
       }
     ],
     "alt": "Caixa azul da Patrulha Canina",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },
@@ -2073,7 +2205,7 @@
       }
     ],
     "alt": "Caixas com personagens Baby Shark",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },
@@ -2106,7 +2238,7 @@
       }
     ],
     "alt": "Lembrancinhas com personagens infantis",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },
@@ -2139,7 +2271,7 @@
       }
     ],
     "alt": "Conjunto de lembrancinhas Baby Shark",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },
@@ -2168,7 +2300,7 @@
       }
     ],
     "alt": "Copo verde com nome Vinícius",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },
@@ -2201,7 +2333,7 @@
       }
     ],
     "alt": "Conjunto de copos verdes personalizados",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },
@@ -2230,7 +2362,7 @@
       }
     ],
     "alt": "Sacola azul da Patrulha Canina",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },
@@ -2263,7 +2395,7 @@
       }
     ],
     "alt": "Lembrancinhas de astronauta embaladas",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },
@@ -2292,7 +2424,7 @@
       }
     ],
     "alt": "Conjunto de baldes personalizados",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },
@@ -2321,7 +2453,7 @@
       }
     ],
     "alt": "Mochila personalizada de super-heróis",
-    "category": "Lembrancinhas",
+    "category": "Personalizados",
     "work": null,
     "order": null
   },

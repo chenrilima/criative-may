@@ -4,6 +4,13 @@ import "./globals.css";
 
 const title = "Criative May | Portfólio de decorações e personalizados";
 const description = "Conheça os trabalhos da Mayara na Criative May: decorações de festa, lembrancinhas, toppers e amigurumis feitos à mão.";
+const shareImage = {
+  url: new URL("/images/partilha-cenario-dinossauros.jpg", siteConfig.siteUrl),
+  width: 1200,
+  height: 630,
+  type: "image/jpeg",
+  alt: "Decoração de aniversário com tema de dinossauros, mesas de doces e balões verdes e laranja",
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),
@@ -17,9 +24,9 @@ export const metadata: Metadata = {
     locale: "pt_BR",
     type: "website",
     url: "/",
-    images: [{ url: "/images/partilha.jpg", width: 1200, height: 630, alt: "Mesa de festa floral da Criative May, com flores e balões em tons de rosa" }],
+    images: [{ ...shareImage, secureUrl: shareImage.url }],
   },
-  twitter: { card: "summary_large_image", title, description, images: ["/images/partilha.jpg"] },
+  twitter: { card: "summary_large_image", title, description, images: [shareImage] },
   icons: { icon: "/images/logo/criative-may-cropped.webp", apple: "/images/logo/criative-may.png" },
 };
 

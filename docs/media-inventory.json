@@ -69,6 +69,18 @@
     ]
   },
   {
+    "original": "public/images/cenarios/1-show-do-pedro-frontal.jpeg",
+    "src": "/images/cenarios/1-show-do-pedro-frontal.jpeg",
+    "status": "galeria",
+    "id": "cenarios-1-show-do-pedro-frontal",
+    "variants": [
+      "/images/portfolio/cenarios-1-show-do-pedro-frontal-f27754148f-240.webp",
+      "/images/portfolio/cenarios-1-show-do-pedro-frontal-f27754148f-400.webp",
+      "/images/portfolio/cenarios-1-show-do-pedro-frontal-f27754148f-640.webp",
+      "/images/portfolio/cenarios-1-show-do-pedro-frontal-f27754148f-960.webp"
+    ]
+  },
+  {
     "original": "public/images/cenarios/1.webp",
     "src": "/images/cenarios/1.webp",
     "status": "galeria",
@@ -123,6 +135,18 @@
       "/images/portfolio/cenarios-5-38e1603e35-240.webp",
       "/images/portfolio/cenarios-5-38e1603e35-400.webp",
       "/images/portfolio/cenarios-5-38e1603e35-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/cenarios/6-show-do-pedro-lateral.jpeg",
+    "src": "/images/cenarios/6-show-do-pedro-lateral.jpeg",
+    "status": "galeria",
+    "id": "cenarios-6-show-do-pedro-lateral",
+    "variants": [
+      "/images/portfolio/cenarios-6-show-do-pedro-lateral-29791eda7d-240.webp",
+      "/images/portfolio/cenarios-6-show-do-pedro-lateral-29791eda7d-400.webp",
+      "/images/portfolio/cenarios-6-show-do-pedro-lateral-29791eda7d-640.webp",
+      "/images/portfolio/cenarios-6-show-do-pedro-lateral-29791eda7d-960.webp"
     ]
   },
   {
@@ -182,6 +206,18 @@
     ]
   },
   {
+    "original": "public/images/cenarios/11-show-do-pedro-mesas.jpeg",
+    "src": "/images/cenarios/11-show-do-pedro-mesas.jpeg",
+    "status": "galeria",
+    "id": "cenarios-11-show-do-pedro-mesas",
+    "variants": [
+      "/images/portfolio/cenarios-11-show-do-pedro-mesas-5f59541644-240.webp",
+      "/images/portfolio/cenarios-11-show-do-pedro-mesas-5f59541644-400.webp",
+      "/images/portfolio/cenarios-11-show-do-pedro-mesas-5f59541644-640.webp",
+      "/images/portfolio/cenarios-11-show-do-pedro-mesas-5f59541644-960.webp"
+    ]
+  },
+  {
     "original": "public/images/cenarios/11.webp",
     "src": "/images/cenarios/11.webp",
     "status": "galeria",
@@ -201,6 +237,18 @@
       "/images/portfolio/cenarios-12-3065e51934-240.webp",
       "/images/portfolio/cenarios-12-3065e51934-400.webp",
       "/images/portfolio/cenarios-12-3065e51934-640.webp"
+    ]
+  },
+  {
+    "original": "public/images/cenarios/show-do-pedro-montagem.jpeg",
+    "src": "/images/cenarios/show-do-pedro-montagem.jpeg",
+    "status": "galeria",
+    "id": "cenarios-show-do-pedro-montagem",
+    "variants": [
+      "/images/portfolio/cenarios-show-do-pedro-montagem-0a1a416277-240.webp",
+      "/images/portfolio/cenarios-show-do-pedro-montagem-0a1a416277-400.webp",
+      "/images/portfolio/cenarios-show-do-pedro-montagem-0a1a416277-640.webp",
+      "/images/portfolio/cenarios-show-do-pedro-montagem-0a1a416277-960.webp"
     ]
   },
   {
@@ -1085,6 +1133,11 @@
     "original": "public/images/logo/criative-may.png",
     "src": "/images/logo/criative-may.png",
     "status": "identidade visual"
+  },
+  {
+    "original": "public/images/cenarios/8.webp",
+    "src": "/images/partilha-cenario-dinossauros.jpg",
+    "status": "derivada para compartilhamento"
   },
   {
     "original": "public/images/eventos/floral-26.jpeg",

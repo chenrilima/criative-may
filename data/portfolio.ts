@@ -1,6 +1,6 @@
 import generatedPhotos from "./portfolio.generated.json";
 
-export const categories = ["Cenários", "Lembrancinhas", "Personalizados", "Toppers", "Amigurumis"] as const;
+export const categories = ["Cenários", "Personalizados", "Toppers", "Amigurumis"] as const;
 
 export type Photo = Omit<(typeof generatedPhotos)[number], "type"> & { type: "photo" };
 const photos: Photo[] = generatedPhotos.map((photo) => ({ ...photo, type: "photo" }));
